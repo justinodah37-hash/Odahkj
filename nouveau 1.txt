@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>article</title>
+</head>
+<section>
+<h4>pays</h4>
+<h4>ville</h4
+<h4>age</h4>
+<h4>nom</h4>
+<h4>prenom</h4>
+</section>
+<body>
